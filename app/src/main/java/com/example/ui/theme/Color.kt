@@ -1,0 +1,48 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Velvet Midnight Slate-Jade (Sanctuary Dark — Non-AMOLED)
+val BgDarkWarm = Color(0xFF0B1214)
+val DeepGreen = Color(0xFF12352E)
+val PremiumGreen = Color(0xFF45D0A8)
+val CalmGold = Color(0xFFDFBC72)
+val WarmWhite = Color(0xFFF2EFE9)
+val DarkCard = Color(0xFF121C1E)
+val DarkElevatedCard = Color(0xFF192729)
+val LightBorder = Color(0xFF243436)
+val DarkLapis = Color(0xFF73B9D7)
+val DarkLapisContainer = Color(0xFF142A35)
+
+// True AMOLED Void & Champagne Brass (Pure #000000)
+val AmoledPureBlack = Color(0xFF000000)
+val AmoledSurface = Color(0xFF0A0F10)
+val AmoledElevatedSurface = Color(0xFF131C1E)
+val AmoledEmeraldGlow = Color(0xFF4CDDB2)
+val AmoledEmeraldContainer = Color(0xFF0C2D26)
+val AmoledGoldRadiant = Color(0xFFEAC87C)
+val AmoledGoldContainer = Color(0xFF1F180A)
+val AmoledWarmWhite = Color(0xFFF6F4EE)
+val AmoledMutedInk = Color(0xFFB5C0BC)
+val AmoledOutline = Color(0xFF1F2D2F)
+val AmoledLapis = Color(0xFF7DC5E4)
+
+// Alabaster & Royal Malachite Daylight (Warm Limestone Sanctuary — Zero Glare)
+val BgLightParchment = Color(0xFFF5F2EA)
+val LightCardSurface = Color(0xFFFCFBF7)
+val LightElevatedSurface = Color(0xFFECE7DA)
+val LightSageContainer = Color(0xFFDEEDE8)
+val LightDeepEmerald = Color(0xFF0B5548)
+val LightOnEmeraldContainer = Color(0xFF07332B)
+val LightBurnishedGold = Color(0xFF8C6319)
+val LightGoldContainer = Color(0xFFF4EAD2)
+val LightOnGoldContainer = Color(0xFF4C360B)
+val LightLapis = Color(0xFF2E5D73)
+val LightLapisContainer = Color(0xFFDFECF1)
+val LightInkText = Color(0xFF141917)
+val LightMutedInk = Color(0xFF535E58)
+val LightOutline = Color(0xFFDDD6C7)
+
+// Semantic
+val AlertRed = Color(0xFFD64541)
+val SuccessTeal = Color(0xFF158A68)

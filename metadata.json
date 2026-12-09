@@ -1,0 +1,6 @@
+{
+  "name": "هداية",
+  "description": "تطبيق إسلامي شامل: قرآن، أذكار، راديو، مواقيت الصلاة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">هداية</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_quran">القرآن</string>
+    <string name="nav_azkar">الأذكار</string>
+    <string name="nav_qibla">القبلة</string>
+    <string name="nav_radio">الراديو</string>
+    <string name="settings_title">الإعدادات</string>
+    <string name="qibla_title">اتجاه القبلة</string>
+    <string name="tasbih_title">المسبحة الإلكترونية</string>
+    <string name="widget_prayer_times_label">مواقيت الصلاة والأذان</string>
+    <string name="widget_prayer_times_desc">عرض مواقيت الصلوات الخمس والصلاة القادمة والوقت المتبقي</string>
+    <string name="widget_azkar_daily_label">إشراقة وذكر اليوم</string>
+    <string name="widget_azkar_daily_desc">آية قرآنية وذكر يومي متجدد حسب الوقت على الشاشة الرئيسية</string>
+    <string name="widget_quick_hub_label">اختصارات هداية السريعة</string>
+    <string name="widget_quick_hub_desc">وصول سريع للأذان والمصحف المصور والأذكار والقبلة</string>
+</resources>
